@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b54b30">
+  <meta name="description" content="A little bird. A big getaway. Run, jump, duck and outsmart the farmer in Gobble Dash — Turkey Escape.">
+  <title>Gobble Dash — Turkey Escape</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">g.</span><div>GOBBLE DASH<small>Turkey Escape</small></div></div>
+    <div class="edition">THE GREAT THANKSGIVING GETAWAY<br>AN ORIGINAL ARCADE ADVENTURE</div>
+  </header>
+  <main>
+    <section class="hud" aria-label="Game statistics">
+      <div><span class="hud-label">SCORE</span><strong id="score">0</strong></div>
+      <div><span class="hud-label">TO FOREST GATE</span><strong id="distance">1,200</strong> <span class="unit">m</span></div>
+      <div><span class="hud-label">LIVES</span><strong id="lives" aria-label="3 lives remaining">♥♥♥</strong></div>
+      <div><span class="hud-label">CURRENT STAGE</span><strong id="stage">1 / Farmyard</strong></div>
+      <div><span class="hud-label">SPEED</span><strong id="speed">41 km/h</strong></div>
+      <button type="button" id="pause-button" class="quiet-button" title="Pause or resume (P)">Pause</button>
+    </section>
+    <section class="viewport" aria-label="Turkey escape game">
+      <canvas id="game" width="1200" height="650" aria-label="Side-view turkey runner. Use Space to jump, Down to duck, Left and Right to change speed.">This game requires a browser with Canvas 2D support.</canvas>
+      <div class="scene-tag" aria-hidden="true">RUN WILD. STAY OFF THE MENU.</div>
+      <div id="status">FOREST GATE · 1,200 m</div>
+      <div class="route" aria-label="Progress to forest"><span aria-hidden="true">⌂</span><div class="progress-track"><div id="progress-fill"></div></div><span aria-hidden="true">♧</span></div>
+      <div id="overlay" class="overlay">
+        <p id="eyebrow">A LITTLE BIRD. A BIG GETAWAY.</p>
+        <h1 id="overlay-title">GOBBLE<br><span>DASH</span></h1>
+        <p id="subtitle">Turkey Escape</p>
+        <div id="instructions" class="instructions">
+          <p><kbd>Space / ↑ / W</kbd> jump · Hold for extra height.</p>
+          <p><kbd>↓ / S</kbd> duck · Hide beside hay to fool the farmer.</p>
+          <p><kbd>← → / A D</kbd> change speed · <kbd>P</kbd> pause.</p>
+          <p>Jump hay, fences &amp; flames. Dodge knives &amp; falling pots.<br>Gather corn for a boost. Golden feathers restore a heart.<br>Outrun the farmer through farmyard, barn &amp; kitchen!</p>
+        </div>
+        <p id="results" hidden></p>
+        <button type="button" id="start-button" class="primary-button">Let’s fly the coop</button>
+        <p id="key-hint">PRESS SPACE TO START</p>
+      </div>
+    </section>
+    <section class="control-bar" aria-label="Game controls">
+      <div class="control-help"><strong>FOLLOW YOUR INSTINCTS.</strong>Hold jump to soar. Duck beside hay to disappear.</div>
+      <div class="buttons">
+        <button type="button" class="action-button" data-action="left" aria-label="Slow down, hold Left or A">Slower<small>A / LEFT</small></button>
+        <button type="button" class="action-button" data-action="right" aria-label="Speed up, hold Right or D">Faster<small>D / RIGHT</small></button>
+        <button type="button" class="action-button" data-action="duck" aria-label="Duck or hide, hold Down or S">Duck<small>S / DOWN</small></button>
+        <button type="button" class="action-button jump" data-action="jump" aria-label="Jump, hold Space, Up or W">Jump<small>HOLD SPACE</small></button>
+      </div>
+    </section>
+  </main>
+  <footer>1 TURKEY &nbsp; · &nbsp; 3 STAGES &nbsp; · &nbsp; 1,200 METRES TO FREEDOM</footer>
+  <script src="./game.js"></script>
+</body>
+</html>
